@@ -1,0 +1,4 @@
+[project]
+name = "qijuj"
+version = "0.1.0"
+description = "qijuj - dkim select for email addresses and headers, in Python"
